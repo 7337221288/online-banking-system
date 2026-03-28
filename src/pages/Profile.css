@@ -1,0 +1,169 @@
+.profile-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f4f7fb;
+  min-height: 100vh;
+}
+
+.profile-card {
+  width: 420px;
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+.profile-card h2 {
+  text-align: center;
+  margin-bottom: 15px;
+  color: #003366;
+}
+
+.profile-image {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.profile-image img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  border: 3px solid #003366;
+}
+
+.profile-details label {
+  font-weight: 600;
+  margin-top: 10px;
+  display: block;
+}
+
+.profile-details input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.profile-buttons {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.profile-buttons button {
+  padding: 10px 20px;
+  margin: 5px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #003366;
+  color: white;
+}
+
+.profile-buttons .save {
+  background: green;
+}
+
+.profile-buttons .cancel {
+  background: red;
+}
+.profile-image input {
+  margin-top: 10px;
+}
+.change-btn {
+  margin-top: 10px;
+  padding: 6px 12px;
+  background: #003366;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+/* Container for Image */
+.profile-image {
+  position: relative; /* Important for overlay */
+  width: 120px;
+  height: 120px;
+  margin: 0 auto 20px;
+}
+
+/* Avatar Image Style */
+.profile-image img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #fff;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* Initial Avatar Style */
+.initial-avatar {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background-color: #003366;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 48px;
+  font-weight: bold;
+  border: 3px solid #fff;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* ✅ OVERLAY STYLE (On top of photo) */
+.image-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.5); /* Dark background */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  opacity: 0; /* Hidden by default */
+  transition: opacity 0.3s ease;
+}
+
+/* Show overlay on hover when editing */
+.profile-image:hover .image-overlay {
+  opacity: 1;
+}
+
+.camera-icon {
+  font-size: 24px;
+  margin-bottom: 5px;
+}
+
+.overlay-text {
+  color: white;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+/* ✅ Remove Button (X) at top right */
+.remove-photo-btn {
+  position: absolute;
+  top: 0;
+  right: 0;
+  background: #ff4d4d;
+  color: white;
+  border: 2px solid white;
+  border-radius: 50%;
+  width: 25px;
+  height: 25px;
+  font-size: 14px;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0;
+  line-height: 1;
+}

@@ -1,0 +1,42 @@
+.loan-form-page{
+max-width:800px;
+margin:auto;
+padding:30px;
+background:white;
+border-radius:10px;
+}
+
+.loan-form{
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+.loan-form h3{
+margin-top:20px;
+color:#1e3a5f;
+}
+
+.form-row{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:15px;
+}
+
+.loan-form input,
+.loan-form select{
+padding:12px;
+border:1px solid #ccc;
+border-radius:6px;
+}
+
+.apply-btn{
+margin-top:20px;
+padding:14px;
+background:#1abc9c;
+color:white;
+border:none;
+border-radius:6px;
+font-size:16px;
+cursor:pointer;
+}

@@ -1,0 +1,71 @@
+.investments-container {
+  padding: 20px;
+  background: #f5f7fb;
+  min-height: 100vh;
+}
+
+/* HEADER */
+.investments-header h2 {
+  color: #1f4e79;
+}
+
+.investments-header p {
+  color: #555;
+  margin-bottom: 20px;
+}
+
+/* SUMMARY */
+.summary-card {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  margin-bottom: 20px;
+}
+
+.summary-card h1 {
+  color: #1a73e8;
+}
+
+/* GRID */
+.investment-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+/* CARD */
+.investment-card {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  transition: 0.3s;
+}
+
+.investment-card:hover {
+  transform: translateY(-5px);
+}
+
+.investment-card h3 {
+  margin-bottom: 10px;
+}
+
+.investment-card p {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+.investment-card button {
+  background: #1f4e79;
+  color: white;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.investment-card button:hover {
+  background: #163a5c;
+}

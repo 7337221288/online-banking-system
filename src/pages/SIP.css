@@ -1,0 +1,126 @@
+/* ===== DARK GREEN BACKGROUND ===== */
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #91d009, #7fa609);
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* ===== MAIN CONTENT ===== */
+.content {
+  margin-left: 250px;
+  width: calc(100% - 250px);
+  padding: 30px;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+/* ===== CENTER ===== */
+.sip-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* ===== TITLE ===== */
+.sip-container h2 {
+  color: #21aee7;
+}
+
+/* ===== CARD ===== */
+.sip-card {
+  width: 100%;
+  max-width: 480px;
+  background: #c6c7c4cd;
+  padding: 28px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+  margin: 20px auto;
+}
+
+/* ===== INPUTS ===== */
+.sip-card input,
+.sip-card select {
+  width: 100%;
+  margin-bottom: 14px;
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #dedfda;
+}
+
+/* ===== BUTTON ===== */
+.sip-card button {
+  width: 100%;
+  padding: 12px;
+  background: #002a72;
+  color: rgb(23, 132, 215);
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.sip-card button:hover {
+  background: #001a4d;
+}
+
+/* ===== INVEST BUTTON ===== */
+.invest-btn {
+  margin-top: 10px;
+  background: #0b8f3a;
+}
+
+.invest-btn:hover {
+  background: #066d2b;
+}
+
+/* ===== ERROR ===== */
+.error {
+  color: red;
+  font-size: 13px;
+}
+
+/* ===== TABLE SECTION ===== */
+.recent-sip {
+  width: 100%;
+  max-width: 850px;
+  margin-top: 30px;
+}
+
+/* ===== TABLE (ONLY BORDER STYLE) ===== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: transparent; /* ❌ no inside color */
+
+  /* ✅ ONLY OUTER BORDER */
+  border: 2px solid #848191b6;
+}
+
+/* ===== HEADER ===== */
+th {
+  background: #002a72;
+  color: #7330d8;
+  padding: 14px;
+
+  border-bottom: 2px solid #c70f3d;
+}
+
+/* ===== DATA ===== */
+td {
+  padding: 12px;
+  text-align: center;
+
+  /* only row lines */
+  border-bottom: 1px solid #002a72;
+}
+
+/* ===== REMOVE LAST ROW BORDER ===== */
+tr:last-child td {
+  border-bottom: none;
+}
+
+/* ===== HOVER EFFECT ===== */
+tr:hover {
+  background: rgba(0, 42, 114, 0.1);
+}

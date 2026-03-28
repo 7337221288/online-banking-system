@@ -1,0 +1,71 @@
+.fd-container {
+  padding: 30px;
+  background: #f5f7fb;
+  min-height: 100vh;
+}
+
+.fd-box {
+  background: white;
+  padding: 25px;
+  width: 400px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.result {
+  margin: 15px 0;
+  color: #1f4e79;
+}
+
+.invest-btn {
+  width: 100%;
+  padding: 10px;
+  background: #1f4e79;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.invest-btn:hover {
+  background: #163a5c;
+}
+.recent-fd {
+  margin-top: 30px;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.recent-fd table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.recent-fd th,
+.recent-fd td {
+  padding: 10px;
+  border-bottom: 1px solid #ccc;
+}
+
+.recent-fd th {
+  background: #f1f5f9;
+}

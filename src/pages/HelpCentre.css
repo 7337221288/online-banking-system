@@ -1,0 +1,208 @@
+/* ===== REAL BANK BACKGROUND (DARK NAVY) ===== */
+body {
+  margin: 0;
+  padding: 0;
+  background: #0b1f3a; /* deep navy */
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* ===== MAIN CONTENT ===== */
+.content {
+  margin-left: 250px;
+  width: calc(100% - 250px);
+  padding: 30px;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+/* ===== CONTAINER ===== */
+.help-container {
+  max-width: 900px;
+  margin: auto;
+  color: #60a2f9;
+}
+
+/* ===== TITLE ===== */
+.help-container h2 {
+  color: #110f0f;
+  font-weight: 600;
+}
+
+/* ===== SUB TEXT ===== */
+.help-container p {
+  color: #116cdb;
+}
+
+/* ===== SEARCH BOX ===== */
+.search-box {
+  width: 100%;
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #07080a;
+  margin: 20px 0;
+  background: hwb(180 92% 6%);
+}
+
+/* ===== FAQ SECTION ===== */
+.faq-section h3 {
+  margin-bottom: 12px;
+  color: #ffffff;
+}
+
+/* ===== FAQ CARD ===== */
+.faq-card {
+  background: #132a4a; /* dark card */
+  padding: 15px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  border-left: 4px solid #f5b400; /* gold accent */
+  transition: 0.3s;
+}
+
+.faq-card:hover {
+  background: #1b3a63;
+}
+
+.faq-card h4 {
+  margin: 0;
+  color: #be7610;
+}
+
+.faq-card p {
+  color: #cbd5e1;
+}
+
+/* ===== CONTACT BOX ===== */
+.contact-box {
+  background: #ffffff;
+  color: #000;
+  padding: 25px;
+  border-radius: 8px;
+  margin-top: 30px;
+}
+
+.contact-box h3 {
+  margin-bottom: 15px;
+}
+
+/* ===== INPUTS ===== */
+.contact-box input,
+.contact-box textarea {
+  width: 100%;
+  margin-bottom: 12px;
+  padding: 11px;
+  border-radius: 5px;
+  border: 1px solid #cbd5e1;
+}
+
+/* ===== BUTTON ===== */
+.contact-box button {
+  width: 100%;
+  padding: 12px;
+  background: #0b3d91; /* bank blue */
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.contact-box button:hover {
+  background: #082c6c;
+}
+
+/* ================= NEW FEATURES ================= */
+
+/* ===== SUCCESS MESSAGE ===== */
+.success-box {
+  background: #e6fffa;
+  color: #065f46;
+  padding: 12px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+  font-weight: 500;
+  border-left: 4px solid #10b981;
+}
+
+/* ===== TICKET SECTION ===== */
+.ticket-section {
+  margin-top: 30px;
+}
+
+.ticket-section h3 {
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+/* ===== TICKET CARD ===== */
+.ticket-card {
+  background: #132a4a;
+  padding: 15px;
+  border-radius: 6px;
+  margin-bottom: 12px;
+  border-left: 4px solid #f5b400;
+  transition: 0.3s;
+}
+
+.ticket-card:hover {
+  background: #1b3a63;
+}
+
+/* ===== TICKET TEXT ===== */
+.ticket-card p {
+  margin: 5px 0;
+  color: #e2e8f0;
+}
+
+/* ===== STATUS COLORS ===== */
+.pending {
+  color: #f5b400;
+  font-weight: bold;
+}
+
+.resolved {
+  color: #22c55e;
+  font-weight: bold;
+}
+/* ===== NO RESULTS FOUND ===== */
+.faq-section p.no-result {
+  color: #f5b400;
+  font-style: italic;
+}
+
+/* ===== PLACEHOLDER COLOR (Search + Inputs) ===== */
+.search-box::placeholder,
+.contact-box input::placeholder,
+.contact-box textarea::placeholder {
+  color: #94a3b8; /* light gray */
+  opacity: 1;
+}
+
+/* ===== SCROLLBAR FOR LONG TICKET LIST ===== */
+.ticket-section {
+  max-height: 300px;
+  overflow-y: auto;
+  padding-right: 5px;
+}
+
+.ticket-section::-webkit-scrollbar {
+  width: 6px;
+}
+
+.ticket-section::-webkit-scrollbar-thumb {
+  background-color: #f5b400;
+  border-radius: 3px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .content {
+    margin-left: 0;
+    width: 100%;
+    padding: 15px;
+  }
+
+  .help-container {
+    padding: 0 10px;
+  }
+}

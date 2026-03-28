@@ -14,7 +14,7 @@ const Header = () => {
       setTimeout(() => {
         const section = document.getElementById(id);
         if (section) section.scrollIntoView({ behavior: "smooth" });
-      }, 200); // Slightly increased delay for reliability
+      }, 200);
     } else {
       const section = document.getElementById(id);
       if (section) section.scrollIntoView({ behavior: "smooth" });
@@ -29,14 +29,14 @@ const Header = () => {
         boxShadow: "0 2px 5px rgba(0,0,0,0.1)",
         position: "sticky",
         top: 0,
-        zIndex: 1000
+        zIndex: 1000,
       }}
     >
       <div
         style={{
           display: "flex",
           justifyContent: "space-between",
-          alignItems: "center"
+          alignItems: "center",
         }}
       >
         {/* Logo */}
@@ -56,9 +56,13 @@ const Header = () => {
               listStyle: "none",
               gap: "20px",
               alignItems: "center",
-              margin: 0
+              margin: 0,
             }}
-          >
+
+          ><li style={navItemStyle} onClick={() => navigate("/")}
+>
+            Home
+             </li>
             <li style={navItemStyle} onClick={() => scrollToSection("about-us")}>
               About Us
             </li>
@@ -70,32 +74,32 @@ const Header = () => {
             </li>
             <li style={navItemStyle} onClick={() => scrollToSection("cards")}>
               Cards
-            </li>
+            </li> 
             <li style={navItemStyle} onClick={() => scrollToSection("personal")}>
               Personal
             </li>
-
-            <li style={navItemStyle}>Business</li>
-            <li style={navItemStyle}>Corporate</li>
-            <li style={navItemStyle}>Customer Service</li>
-            <li style={navItemStyle}>Contact Us</li>
+            <li style={navItemStyle} onClick={() => scrollToSection("business")}>
+              Business
+            </li>
+             <li style={navItemStyle} onClick={() => scrollToSection("corporate")}>
+              Corporate
+             </li>
+            <li style={navItemStyle} onClick={() => scrollToSection("customer-service")}> 
+              Customer Service
+              </li>
+            <li style={navItemStyle} onClick={() => scrollToSection("contact-us")}>
+              Contact Us</li>
 
             {/* Register Button */}
             <li>
-              <button
-                onClick={() => navigate("/register")}
-                style={registerBtn}
-              >
+              <button onClick={() => navigate("/register")} style={registerBtn}>
                 Register
               </button>
             </li>
 
             {/* Login Button */}
             <li>
-              <button
-                onClick={() => navigate("/login")}
-                style={loginBtn}
-              >
+              <button onClick={() => navigate("/login")} style={loginBtn}>
                 Login
               </button>
             </li>
